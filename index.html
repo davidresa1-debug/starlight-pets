@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starlight Pets - Hogar de Mascotas</title>
+    <style>
+        /* Fondo decorativo */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff8f0;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            text-align: center;
+            background-image: radial-gradient(#ffd8a8 1px, transparent 1px), radial-gradient(#ffe5b4 1px, transparent 1px);
+            background-position: 0 0, 25px 25px;
+            background-size: 50px 50px;
+            scroll-behavior: smooth;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: #ffcc8f;
+            padding: 40px 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-bottom: 4px dotted #ff9b42;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header img {
+            width: 180px;
+            border-radius: 50%;
+            position: relative;
+            z-index: 2;
+            animation: bounce 3s infinite;
+        }
+
+        /* Efecto estrellitas alrededor del logo */
+        .estrella {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: gold;
+            border-radius: 50%;
+            box-shadow: 0 0 10px gold;
+            animation: sparkle 2s infinite;
+        }
+
+        .estrella:nth-child(1) { top: 20%; left: 20%; animation-delay: 0s; }
+        .estrella:nth-child(2) { top: 10%; right: 25%; animation-delay: 0.5s; }
+        .estrella:nth-child(3) { bottom: 20%; left: 25%; animation-delay: 1s; }
+        .estrella:nth-child(4) { bottom: 15%; right: 20%; animation-delay: 1.5s; }
+
+        @keyframes sparkle {
+            0%, 100% { transform: scale(1); opacity: 0.7; }
+            50% { transform: scale(1.8); opacity: 1; }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-top: 15px;
+            color: #333;
+        }
+
+        section {
+            padding: 40px 20px;
+            margin: 30px auto;
+            max-width: 900px;
+            background-color: #fffdf8;
+            border-radius: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border: 2px dashed #ffcc8f;
+        }
+
+        h2 {
+            color: #ff8c42;
+            font-size: 1.8em;
+        }
+
+        .boton-naranja {
+            background-color: #ff8c42;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .boton-naranja:hover {
+            background-color: #ffb347;
+        }
+
+        footer {
+            background-color: #ffcc8f;
+            padding: 15px;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #333;
+            border-top: 4px dotted #ff9b42;
+        }
+
+        /* Botón flotante de WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            width: 65px;
+            height: 65px;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25D366;
+            border-radius: 50%;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            animation: bounce 2.5s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            background-color: #1ebe5c;
+        }
+
+        .whatsapp-float img {
+            width: 38px;
+            height: 38px;
+        }
+
+        /* Responsivo */
+        @media (max-width: 600px) {
+            h1 { font-size: 2em; }
+            h2 { font-size: 1.4em; }
+            section { padding: 25px 15px; }
+            .boton-naranja { padding: 10px 20px; font-size: 0.9em; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sonidos -->
+    <audio autoplay loop>
+        <source src="https://cdn.pixabay.com/audio/2023/07/04/audio_eb1b3f2cf7.mp3" type="audio/mpeg">
+    </audio>
+    <audio autoplay loop>
+        <source src="https://cdn.pixabay.com/audio/2023/06/15/audio_f8b6ffbaf7.mp3" type="audio/mpeg">
+    </audio>
+
+    <header>
+        <div class="estrella"></div>
+        <div class="estrella"></div>
+        <div class="estrella"></div>
+        <div class="estrella"></div>
+
+        <img src="starligth pets.png" alt="Logo Starlight Pets">
+        <h1>Starlight Pets</h1>
+        <p>🐾 Todo es <strong>GRATIS</strong> — jornadas, adopciones y cuidados 💕</p>
+        <a href="#jornadas">
+            <button class="boton-naranja">🐾 Conocer Jornadas</button>
+        </a>
+    </header>
+
+    <section id="quienes-somos">
+        <h2>¿Quiénes Somos?</h2>
+        <p>Starlight Pets es un hogar de mascotas destinado a la comodidad y seguridad de los animales que viven en la calle y han sido maltratados, prestando servicios como jornadas de vacunación, esterilización y adopción.</p>
+    </section>
+
+    <section id="objetivo">
+        <h2>Nuestro Objetivo</h2>
+        <p>Nuestro objetivo es brindar la mayor comodidad tanto a gatos, perros y otros animales exóticos como aves, cuyes o tortugas. También concientizamos a las personas sobre el maltrato que han sufrido estos animales y las circunstancias en las que vivieron, para que quienes los adopten no repitan los mismos errores.</p>
+    </section>
+
+    <section id="jornadas">
+        <h2>Jornadas y Campañas</h2>
+        <p>Ofrecemos jornadas de vacunación, esterilización y campañas de adopción totalmente <strong>gratuitas</strong>. 🩺🐕🐈</p>
+        <p>📅 Se realizan mensualmente, brindando atención y esperanza a cada peludo que necesita una familia.</p>
+        <p>📞 Contáctanos para más información: <strong>3117838366</strong></p>
+    </section>
+
+    <section id="fundador">
+        <h2>Nuestro Fundador</h2>
+        <p>👋 ¡Hola! Mi nombre es <strong>David Restrepo Salas</strong>. Soy un apasionado por los animales y dedico mi tiempo a brindarles una segunda oportunidad, amor y protección. 🐾</p>
+    </section>
+
+    <!-- Botón flotante WhatsApp -->
+    <a href="https://wa.me/573117838366" class="whatsapp-float" target="_blank" title="¡Chatea con nosotros!">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <footer>
+        <p>© 2025 Starlight Pets — Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
